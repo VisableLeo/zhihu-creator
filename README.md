@@ -36,7 +36,9 @@ zhihu-creator/
 ├── 05-publish/publish-flow.md     ← 发布 SOP + 冷启动
 ├── 06-tracking/
 │   ├── performance-log.md         ← 数据与收益台账
-│   └── review.md                  ← 月度复盘
+│   ├── review.md                  ← 月度复盘
+│   ├── diagnosis-log.md           ← ⭐ 内容数据诊断存档（含盐粒/阅读优化基线）
+│   └── publishing-style.md        ← ⭐ 发布形式与频率规范（垂直度/文章vs想法/配比）
 ├── 07-lessons/
 │   ├── learning-plan.md           ← ⭐ 12 周学习计划（读书×实操×输出循环）
 │   └── resources.md               ← 延展阅读与避坑
